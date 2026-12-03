@@ -1,3 +1,3 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Animated 8-bit banner" width="100%">
+  <img src="./assets/banner-noir.svg" alt="Animated 8-bit banner noir" width="100%">
 </p>
